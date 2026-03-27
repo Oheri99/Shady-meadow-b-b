@@ -117,7 +117,7 @@ automation-test-suite/
 
 ### 🧪 Run all tests
 
-npx playwright test
+npx playwright test - used
 
 
 
